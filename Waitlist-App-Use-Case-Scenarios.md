@@ -2,12 +2,16 @@
 
 ## Use-Case Scenarios
 
-
 ###[Epic Scenario - *Patron*](#Epic-Scenario-|-Patron)
+
 ###[Epic Scenario - *Admin*](#Epic-Scenario-|-Admin)
+
 ###[Status Check and Cancel  Patron](#Status-Check-and-Cancel-|-Patron)
+
 ###[No Show Scenario | *Admin*](#No-Show-Scenario-|-Admin)
+
 ###[Switching Positions Scenario | *Admin*](#Switching-Positions-Scenario-|-Admin)
+
 ###[Cancel Position Scenario | *Admin*](#Cancel-Position-Scenario-|-Admin)
 
 
