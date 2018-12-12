@@ -1,6 +1,6 @@
 #  Bikechain Waiting List App Use-Case Scenarios
 
-Use-Case Scenarios
+## Use-Case Scenarios
 
 [Epic Scenario - *Patron*](#Epic-Scenario-|-Patron)
 
@@ -18,7 +18,7 @@ Use-Case Scenarios
 
 
 ### Epic Scenario | *Patron*
---
+
 -	Samantha walks into the shop with bike to add themselves to waitlist app
 -	She notices a terminal with a sign that says: Waiting List.
 -	She walks over looking to sign up and get a sense for how long a wait it would be.
@@ -34,7 +34,7 @@ Use-Case Scenarios
 
 
 ### Epic Scenario | *Admin*
---
+
 - Beth completes helping Adam with his bike.
 - Adam gets his bike off the stand and leaves the shop.
 - Beth goes to the waiting list app, looks at the next person on the waiting list (Samantha) and presses ‘stand available’.
@@ -49,7 +49,7 @@ Use-Case Scenarios
 
 
 ### Status Check and Cancel | *Patron*
---
+
 *	Samantha has gone to Bikechain and added herself to the waiting list.
 *	She notices a terminal with a sign that says: Waiting List.
 *	She also gets a text message that says: ‘Welcome to the bikechain waitlist app. We’ll text you when a stand is ready. To see where you are on the list: text status. To cancel text cancel’.
@@ -59,7 +59,7 @@ Use-Case Scenarios
 * She gets the following message: ‘You’re listing has been removed. Thanks for letting us know’.
 
 ### No Show Scenario | *Admin*
---
+
 * Beth completes helping Adam with his bike.
 * Adam gets his bike off the stand and leaves the shop.
 * Beth goes to the waiting list app and presses complete on Adam.
@@ -75,7 +75,7 @@ Use-Case Scenarios
 
 
 ### Switching Positions Scenario | *Admin*
---
+
 * Beth completes helping Adam with his bike.
 * Adam gets his bike off the stand and leaves the shop.
 * Beth goes to the waiting list app and presses complete on Adam.
@@ -85,7 +85,7 @@ Use-Case Scenarios
 
 
 ### Cancel Position Scenario | *Admin*
---
+
 * Beth is approached by Elsie.
 * Elsie mentions that she added herself to the list but will not be waiting.
 * Beth finds and cancels Elsie’s listing.
