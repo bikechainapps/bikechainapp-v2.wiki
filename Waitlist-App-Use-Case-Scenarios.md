@@ -2,17 +2,17 @@
 
 ## Use-Case Scenarios
 
-[Epic Scenario - *Patron*](#Epic-Scenario-|-Patron)
+[Epic Scenario - *Patron*](Waitlist-App-Use-Case-Scenarios#epic-scenario--patron)
 
-[Epic Scenario - *Admin*](#Epic-Scenario-|-Admin)
+[Epic Scenario - *Admin*](Waitlist-App-Use-Case-Scenarios#epic-scenario--admin)
 
-[Status Check and Cancel  Patron](#Status-Check-and-Cancel-|-Patron)
+[Status Check and Cancel  Patron](Waitlist-App-Use-Case-Scenarios#status-check-and-cancel--patron)
 
-[No Show Scenario | *Admin*](#No-Show-Scenario-|-Admin)
+[No Show Scenario | *Admin*](Waitlist-App-Use-Case-Scenarios#no-show-scenario--admin)
 
-[Switching Positions Scenario | *Admin*](#Switching-Positions-Scenario-|-Admin)
+[Switching Positions Scenario | *Admin*](Waitlist-App-Use-Case-Scenarios#switching-positions-scenario--admin)
 
-[Cancel Position Scenario | *Admin*](#Cancel-Position-Scenario-|-Admin)
+[Cancel Position Scenario | *Admin*](Waitlist-App-Use-Case-Scenarios#cancel-position-scenario--admin)
 
 
 
