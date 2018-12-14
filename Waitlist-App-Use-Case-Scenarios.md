@@ -1,5 +1,9 @@
 #  Bikechain Waiting List App Use-Case Scenarios
 
+## Users
+Patron - A person who is a customer, especially a regular one.
+Admin - A person who controls the waitlist
+
 ## Use-Case Scenarios
 
 [Epic Scenario - *Patron*](Waitlist-App-Use-Case-Scenarios#epic-scenario--patron)
@@ -90,3 +94,7 @@
 * Elsie mentions that she added herself to the list but will not be waiting.
 * Beth finds and cancels Elsie’s listing.
 * She sees the system update where Elsie is moved to the No-Shows list from the Waiting list.
+
+### Export | *Admin*
+
+* Beth exports the list of individuals for the year.
