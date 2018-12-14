@@ -2,6 +2,7 @@
 
 ## Users
 Patron - A person who is a customer, especially a regular one.
+
 Admin - A person who controls the waitlist
 
 ## Use-Case Scenarios
